@@ -1,0 +1,1 @@
+Past hackathon project: a symptom-urgency classifier for clinic portal messages using a pretrained embedding model, three-queue routing via the clinic API, and a full audit log with human override on every card.

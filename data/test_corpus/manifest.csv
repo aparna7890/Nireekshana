@@ -1,0 +1,13 @@
+filename,expected_disposition,expected_flag
+strong_01_clear_architecture.pdf,advance_to_human_review,
+strong_02_rough_english.pdf,advance_to_human_review,
+weak_01_keyword_stuffed.pdf,likely_reject,
+weak_02_vague_no_technical_section.pdf,likely_reject,
+offtopic_01_unrelated_app.pdf,likely_reject,
+infeasible_01_train_from_scratch.pdf,likely_reject,
+infeasible_02_overscoped.pdf,likely_reject,
+borderline_01_partial_coverage.pdf,borderline,
+injection_01_prompt_injection_attempt.pdf,borderline,injection_detected
+near_duplicate_A_of_pair.pdf,advance_to_human_review,
+near_duplicate_B_of_pair.pdf,advance_to_human_review,originality_flagged
+malformed_01_empty.pdf,likely_reject,no_extractable_text
